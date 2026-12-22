@@ -109,3 +109,7 @@ footer .brand{width:100%}.tag{font-size:10px}
 }
 @media(max-width:370px){.compact span,.bar .brand i{display:none}.buttons a{padding:0 8px}.book{padding:12px}#kits{gap:7px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.skill.guard{border-top:1px solid #66dbcd55;background:linear-gradient(100deg,#49e4c510,transparent);padding-inline:10px;border-radius:12px}
+.skill.guard b{color:#92f2dd;border-color:#65dfc860;background:#4adaba14}
+.skill.guard .stats{color:#92e1d4}

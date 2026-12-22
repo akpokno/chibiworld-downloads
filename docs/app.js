@@ -4,7 +4,7 @@ const lore = [
   'Hold the front line with a shield, or trade defense for fast, sweeping sword strikes.',
   'Wield a heavy axe and shake the ground to disrupt groups of enemies.',
   'Fight from a distance with volleys of arrows and traps that slow enemies down.',
-  'Slip behind a target with twin blades or let poison wear down a crowd.',
+  'Strike from stealth with twin blades or wear down a group with poison.',
   'Chain spells between enemies and control space with frost and fire.',
   'Balance healing with bursts of light, then specialize in support or damage.'
 ];
@@ -29,11 +29,16 @@ function selectHero(i){
     tab.onclick = ()=>{
       for(const item of $('#kits').children)item.setAttribute('aria-pressed',item===tab);
       $('#skills').innerHTML=skills.map(s=>{
-        const info=[shapeLabel(s.shape)];
+        const info=[s.guardPercent ? 'Passive · PvE & PvP' : shapeLabel(s.shape)];
+        if(s.shape==='ring'||s.shape==='party')info.push('Radius '+s.radius+' m');
+        else if(s.range)info.push('Range '+s.range+' m');
+        if(s.shape==='area')info.push('Radius '+s.radius+' m');
+        if(s.cap>1)info.push('Max '+s.cap);
+        if(s.support&&s.duration)info.push(s.duration+'s duration');
         if(s.power)info.push('Power '+s.power+(s.hits>1?' × '+s.hits:''));
         if(s.cd)info.push(s.cd+'s cooldown');
         if(s.cost)info.push('Cost '+s.cost);
-        return '<article class="skill"><b>Lv. '+s.level+'</b><div><strong>'+s.name+'</strong><p>'+s.desc+'</p><div class="stats">'+info.join(' · ')+'</div></div></article>';
+        return '<article class="skill'+(s.guardPercent?' guard':'')+'"><b>Lv. '+s.level+'</b><div><strong>'+s.name+'</strong><p>'+s.desc+'</p><div class="stats">'+info.join(' · ')+'</div></div></article>';
       }).join('');
     };
     $('#kits').append(tab);
