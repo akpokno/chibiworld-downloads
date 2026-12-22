@@ -15,3 +15,7 @@ Use your existing account. Registered characters keep their inventory and progre
 The Mac previews are ad hoc signed and have not been notarized by Apple. Older launchers use a separate compatibility filename for the same signed game. [All releases](https://github.com/akpokno/chibiworld-downloads/releases)
 
 KayKit asset licenses are included in the game package.
+
+## English website · 22 December 2026
+
+[Moonbell Odyssey on Cloudflare Pages](https://moonbell-odyssey.pages.dev/) is the main player site. GitHub hosts the v12 binaries. The site source is in docs/. Cloudflare Pages uses Direct Upload. A git push alone does not refresh Cloudflare. Deploy only the nine public files index.html, style.css, app.js, roster.js, moon.svg, cast.webp, hero.webp, qr.png and briarbell.jpg at the archive root. Do not include private project files. Confirm the pre-alpha version, the skill guide and the status of TestFlight enrollment on every update.
