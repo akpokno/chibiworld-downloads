@@ -1,12 +1,14 @@
 # Moonbell Odyssey
 
-[Download Moonbell Odyssey for Android or macOS](https://github.com/akpokno/chibiworld-downloads/releases/tag/game-mac-v10)
+[Download Moonbell Odyssey for Android or macOS](https://github.com/akpokno/chibiworld-downloads/releases/tag/game-mac-v11)
 
 ## Play online
 
-- Android ARM64 — install [MoonbellOdyssey-Android-v10.apk](https://github.com/akpokno/chibiworld-downloads/releases/download/game-mac-v10/MoonbellOdyssey-Android-v10.apk) over the existing installation.
-- Mac — extract [MoonbellOdyssey-macOS.zip](https://github.com/akpokno/chibiworld-downloads/releases/download/game-mac-v10/MoonbellOdyssey-macOS.zip) and open Moonbell Odyssey.app.
-- Optional Apple silicon launcher — [MoonbellOdyssey-Launcher-macOS.zip](https://github.com/akpokno/chibiworld-downloads/releases/download/game-mac-v10/MoonbellOdyssey-Launcher-macOS.zip) checks for signed game updates.
+Version 11 is required after the dedicated server migration. Update the Mac launcher too if you use it to sign in.
+
+- Android ARM64 — install [MoonbellOdyssey-Android-v11.apk](https://github.com/akpokno/chibiworld-downloads/releases/download/game-mac-v11/MoonbellOdyssey-Android-v11.apk) over the existing installation.
+- Mac — extract [MoonbellOdyssey-macOS.zip](https://github.com/akpokno/chibiworld-downloads/releases/download/game-mac-v11/MoonbellOdyssey-macOS.zip) and open Moonbell Odyssey.app.
+- Optional Apple silicon launcher — [MoonbellOdyssey-Launcher-macOS.zip](https://github.com/akpokno/chibiworld-downloads/releases/download/game-mac-v11/MoonbellOdyssey-Launcher-macOS.zip) checks for signed game updates.
 
 Use your existing account. Registered characters keep their inventory and progress. Guest progress lasts for the session. One game can run per installation. The game requires an internet connection.
 
