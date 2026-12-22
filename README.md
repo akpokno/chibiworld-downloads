@@ -1,12 +1,15 @@
-# ChibiWorld downloads
+# Moonbell Odyssey
 
-Public game and launcher packages for ChibiWorld staging. Source code is maintained separately in a private repository.
+[Download Moonbell Odyssey for Android or macOS](https://github.com/akpokno/chibiworld-downloads/releases/tag/game-mac-v10)
 
-Download releases from https://github.com/akpokno/chibiworld-downloads/releases .
-Requires Apple Silicon/macOS 13+. These development applications are ad-hoc signed and not notarized.
+## Play online
 
-The current prototype supports account sign-in and basic multiplayer movement. Combat authority, reconnect and persistent gameplay are still under development.
+- Android ARM64 — install [MoonbellOdyssey-Android-v10.apk](https://github.com/akpokno/chibiworld-downloads/releases/download/game-mac-v10/MoonbellOdyssey-Android-v10.apk) over the existing installation.
+- Mac — extract [MoonbellOdyssey-macOS.zip](https://github.com/akpokno/chibiworld-downloads/releases/download/game-mac-v10/MoonbellOdyssey-macOS.zip) and open Moonbell Odyssey.app.
+- Optional Apple silicon launcher — [MoonbellOdyssey-Launcher-macOS.zip](https://github.com/akpokno/chibiworld-downloads/releases/download/game-mac-v10/MoonbellOdyssey-Launcher-macOS.zip) checks for signed game updates.
 
-In the updater launcher, use Settings to check and install game updates. The launcher itself must currently be updated manually. Game updates retain earlier installed versions.
+Use your existing account. Registered characters keep their inventory and progress. Guest progress lasts for the session. One game can run per installation. The game requires an internet connection.
 
-KayKit asset licenses are included in the game package. Never publish credentials or user data here.
+The Mac previews are ad hoc signed and have not been notarized by Apple. Older launchers use a separate compatibility filename for the same signed game. [All releases](https://github.com/akpokno/chibiworld-downloads/releases)
+
+KayKit asset licenses are included in the game package.
