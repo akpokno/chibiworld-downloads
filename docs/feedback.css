@@ -1,0 +1,20 @@
+#feedback{border-block:1px solid var(--line);background:linear-gradient(100deg,#0a1229ef,#102044f5),url(briarbell.jpg) center/cover}
+.voice{display:grid;grid-template-columns:0.87fr 1.13fr;gap:6%;align-items:center}
+.invitation p{max-width:39ch;color:var(--muted);font-size:17px}
+.privacy-badge{display:flex;align-items:center;gap:10px;font-size:14px;color:#a6e9dc;margin-top:24px}
+.privacy-badge svg{flex:none;width:21px}
+#player-note{padding:clamp(18px,3vw,34px);border:1px solid #ffdb9145;background:linear-gradient(145deg,#192b51,#101939);border-radius:24px;box-shadow:0 24px 60px #060c2266;min-width:0}
+#player-note .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+#player-note label{font-size:14px;font-weight:650}
+#player-note label span,.note-meta,#player-note small{color:var(--muted);font-weight:400;font-size:13px}
+#player-note :is(textarea,select,input){display:block;font:16px/1.5 system-ui;color:var(--light);width:100%;margin:6px 0 16px;padding:12px;border:1px solid #47587f;border-radius:10px;background:#0a1430}
+#player-note textarea{resize:vertical;min-height:110px;margin-bottom:6px}
+#player-note ::placeholder{color:#a6b3cd}
+.note-meta{display:flex;justify-content:space-between;gap:12px;margin-bottom:20px}
+#characters{white-space:nowrap}#player-note button{width:100%}#player-note button:disabled{opacity:.6;cursor:wait}
+#player-note small{display:block;margin-top:15px}#player-note a{color:var(--gold);text-decoration:underline}
+#note-status:empty{display:none}#note-status{color:#91f0d7;font-weight:600;overflow-wrap:anywhere}
+#note-status.error{color:#ffd1c2}
+@media(min-width:801px) and (max-width:1100px){nav{gap:12px}nav a{font-size:13px}.bar{width:96%}.bar .brand{font-size:18px}}
+@media(max-width:800px){.voice{grid-template-columns:100%;gap:26px}.privacy-badge{margin-top:12px}.invitation p{font-size:16px}}
+@media(max-width:500px){#player-note .pair{grid-template-columns:100%;gap:0}.voice{width:92%}.invitation{padding-inline:8px}}
