@@ -5,20 +5,20 @@
 <title>Moonbell Odyssey — A Chibi Fantasy MMORPG</title>
 <meta name="description" content="Explore Briarbell, choose from six classes and learn all 132 skills. Discover the world of Moonbell Odyssey.">
 <meta name="theme-color" content="#0a1126"><meta property="og:image" content="https://moonbell-odyssey.pages.dev/hero.webp">
-<link rel="icon" href="moon.svg"><link rel="preload" as="image" href="hero.webp">
-<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/png" href="moonbell.png"><link rel="apple-touch-icon" href="moonbell.png"><link rel="preload" as="image" href="hero.webp">
+<link rel="stylesheet" href="style.css?beta=30">
 <script defer src="roster.js"></script><script defer src="app.js"></script>
 </head>
 <body>
 <header><div class="wrap bar">
-<a class="brand" href="#home"><img src="moon.svg" alt="" width="44" height="44">Moonbell <i>Odyssey</i></a>
+<a class="brand" href="#home"><img src="moonbell.png" alt="" width="44" height="44">Moonbell <i>Odyssey</i></a>
 <nav id="nav" aria-label="Main"><a href="#home" class="active">Home</a><a href="#classes">Classes &amp; Skills</a><a href="#world">Gameplay</a><a href="#faq">FAQ</a></nav>
-<a href="#devices" class="cta compact">Downloads</a>
+<a href="#devices" class="cta compact">Join the Beta</a>
 <button id="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button>
 </div></header>
 <main>
 <section id="home"><div class="wrap intro">
-<div class="tag"><span></span> Pre-alpha <b>·</b> Android v29</div>
+<div class="tag"><span></span> Early access <b>·</b> Android v30</div>
 <h1>Moonbell<br><em>Odyssey</em></h1>
 <p>Six classes. One shared world. Cross the bridge at Briarbell and carve your own path in a chibi fantasy MMORPG.</p>
 <div class="buttons"><a class="cta" href="#classes">Explore Classes <span>↓</span></a>
@@ -33,7 +33,7 @@
 <div id="identity" aria-live="polite"></div>
 <div id="kits" aria-label="Skill sets"></div>
 <div id="skills"></div>
-<small>Pre-alpha skill guide. Values can change. Power is per hit before gear and defense. Level 30 passives reduce direct hits in PvE and PvP. They do not reduce damage over time or reflected damage.</small>
+<small>Beta skill guide. Values can change. Power is per hit before gear and defense. Level 30 passives reduce direct hits in PvE and PvP. They do not reduce damage over time or reflected damage.</small>
 </div></section>
 <section id="world"><div class="wrap pad">
 <div class="eyebrow">Gameplay</div><h2>Life in Briarbell</h2>
@@ -43,20 +43,39 @@
 <article><b>02</b><div><h3>Hunt your way</h3><p>Drag on open ground to move. Turn on Auto Hunt to chase enemies, or steer yourself. Hold a skill for half a second to switch between Auto and Manual.</p></div></article>
 <article><b>03</b><div><h3>Return with loot</h3><p>Collect gear for ten slots. Bring five fragments to Bram for one upgrade material, or visit Opal to browse the auction.</p></div></article>
 </div></div></div></section>
-<section id="devices" class="wrap pad">
-<div class="eyebrow">Moonbell Odyssey</div><h2>Downloads</h2>
+<section id="devices" class="wrap pad" aria-labelledby="test-title">
+<div class="eyebrow">Moonbell Odyssey</div><h2 id="test-title">Join the Beta</h2>
+<p class="subtitle">Choose your device. This page will show the latest testing links.</p>
 <div class="platforms">
 <article>
-<small>Pre-alpha · v29</small><h3>Android</h3>
-<p>For ARM64 phones and tablets. Install the signed APK directly from GitHub.</p>
-<a class="cta" href="https://github.com/akpokno/chibiworld-downloads/releases/download/android-v29/MoonbellOdyssey-Android-v29.apk">Download APK ↓</a>
-</article>
-<article><small class="wait">Desktop</small><h3>macOS</h3><p>Mac downloads are closed for this test.</p><span class="ghost" style="cursor:default">Coming soon</span></article>
-<article><small class="wait">TestFlight</small><h3>iPhone &amp; iPad</h3><p>We’ll post an invitation here when testing opens.</p><span class="ghost" style="cursor:default">Coming soon</span></article>
+<small>Google Play · Closed test</small><h3>Android</h3>
+<ol>
+<li><strong>Join the Google Group</strong>
+<p>Sign in with the Google account you use on Google Play. Joining the group only registers your interest until Play enrollment opens.</p>
+<a class="cta" href="https://groups.google.com/g/moonbell-odyssey-android-beta">Join Google Group</a></li>
+<li><strong>Opt in on Google Play</strong>
+<p>When enrollment opens, return here for the opt-in link. If you’re an internal tester, leave the internal test before joining the closed test. Then install the game from Google Play.</p></li>
+</ol>
+<div class="alternate"><strong>Want to play now?</strong>
+<p>Download the signed APK from GitHub for ARM64 Android phones and tablets. No group membership is needed for this version.</p>
+<a class="ghost" href="https://github.com/akpokno/chibiworld-downloads/releases/download/android-v30/MoonbellOdyssey-Android-v30.apk">Download APK · v30 · 33.3 MB</a>
 </div>
-<details open><summary>Installing Android v29</summary>
-<p>Already playing? Open the game and accept the update, or install the APK over your existing copy. Keep the app and its data on your device.</p>
-<p>For a first install, open the downloaded APK on Android and follow the system prompts. Keep Play Protect on. Once installed, open Moonbell Odyssey and sign in or choose Guest. You need an internet connection to play.</p>
+</article>
+<article>
+<small class="wait">TestFlight · Awaiting review</small><h3>iOS</h3>
+<ol>
+<li><strong>Install TestFlight</strong>
+<p>On your iPhone or iPad, get Apple’s TestFlight app from the App Store.</p></li>
+<li><strong>Wait for the invitation</strong>
+<p>Apple’s review is pending. When testing opens, come back to this page on your device to accept the invitation and install Moonbell Odyssey.</p></li>
+</ol>
+<div class="alternate"><strong>TestFlight invitations are closed</strong>
+<p>Installing TestFlight alone won’t give you access to the game.</p></div>
+</article>
+</div>
+<details><summary>How do I install the Android APK?</summary>
+<p><strong>First install</strong> · Open the downloaded APK and follow the Android prompts. Keep Play Protect on. Open Moonbell Odyssey and sign in or choose Guest. You need an internet connection to play.</p>
+<p><strong>Already using the APK?</strong> Open the game and accept the update, or install the APK over your existing copy. Keep the app and its data on your device.</p>
 </details>
 </section>
 <section id="faq" class="wrap pad"><div class="eyebrow">Player help</div><h2>Before you play</h2>
@@ -64,7 +83,7 @@
 <details><summary>When do I unlock a specialization?</summary><p>Starter skills unlock at levels 1, 3, 6 and 10. Choose a path at level 20. Each path has six active skills, two passives at 30 and 40, and an advanced skill at 50. Changing paths has a seven-day cooldown and resets allocated talents.</p></details>
 <details><summary>How do the level 30 and 40 passives work?</summary><p>At level 30, your specialization protects you against direct hits from monsters and players. Each path has its own condition. For example, an Assassin takes 20% less direct damage for 3 seconds after Lantern Slip. At level 40, one of your attacks gains 15% base power. Both passives work automatically and cost no resources.</p></details>
 <details><summary>Can I earn rewards offline?</summary><p>No. Auto Hunt works while you play online. Turning off Auto Hunt stops pursuit. To control every attack yourself, also switch each skill to Manual.</p></details>
-<details><summary>What does pre-alpha mean?</summary><p>This is an early playable build. The portraits and cover are concept art. In-game models, abilities and balance are evolving. Party controls and dungeons are still in development. Progress may change before release.</p></details>
+<details><summary>What should I expect as a tester?</summary><p>This is an early playable build. The portraits and cover are concept art. In-game models, abilities and balance are evolving. Party controls and dungeons are still in development. Progress may change before release.</p></details>
 </section></main>
-<footer><div class="wrap"><a href="#home" class="brand"><img src="moon.svg" width="32" height="32" alt=""> Moonbell <i>Odyssey</i></a><a href="#home">Back to top ↑</a></div></footer>
+<footer><div class="wrap"><a href="#home" class="brand"><img src="moonbell.png" width="32" height="32" alt=""> Moonbell <i>Odyssey</i></a><a href="#home">Back to top ↑</a></div></footer>
 </body></html>
