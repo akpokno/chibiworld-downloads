@@ -36,7 +36,7 @@
 <li><strong>Security and support.</strong> We use network details such as IP addresses, request times, app version, errors, transaction records, support messages and deletion request references to run the service, prevent abuse, investigate problems and handle requests.</li>
 </ul>
 <h2>What other people can see</h2>
-<p>Other players can see your public character or guest name, appearance, game actions and information shown in shared features such as auctions and leagues. World messages go to connected players. League and party messages go to the relevant group. Private messages are routed to the sender and recipient.</p>
+<p>Other players can see your public character or guest name, appearance, game actions and information shown in shared features such as auctions and leagues. World messages are public. Players who join later can also read recent World messages. League and party messages go to the relevant group. Private messages are routed to the sender and recipient.</p>
 <p>Chat passes through the game server and is not end-to-end encrypted. Other people can save what you share. Avoid putting private information in your display name or messages.</p>
 <h2>What stays on your device</h2>
 <p>Local data includes display and control preferences, skill settings, selected appearance, cached content and installation or guest keys. If you choose <strong>Remember me on this device</strong>, the app saves a refresh token using Android Keystore protection or the iOS Keychain. It does not save your password for this feature. Sign out to remove the saved login.</p>
@@ -55,7 +55,7 @@
 <h2 id="retention">How long we keep data</h2>
 <ul>
 <li><strong>Profiles.</strong> We retain registered game data and persistent guest social profiles until you request deletion. Guest gameplay progress ends at disconnect. Local server backups normally rotate out in about a week.</li>
-<li><strong>Chat.</strong> The game routes messages live and keeps up to 120 recent messages in client memory. There is no permanent in-game chat archive. Copies saved by recipients or included in a support report can last longer.</li>
+<li><strong>Chat.</strong> The game keeps up to 120 recent messages in client memory. The game server keeps up to 30 public World messages in memory until newer posts replace them or the server restarts. Private, party and league messages are excluded from this replay. There is no permanent in-game chat archive. Copies saved by recipients or included in a support report can last longer.</li>
 <li><strong>Support, security and transactions.</strong> We keep correspondence, request records and relevant security or marketplace audit information for as long as needed to resolve the matter, prevent misuse, address a dispute or meet a legal obligation. We limit any records retained after deletion to these purposes.</li>
 <li><strong>Provider records.</strong> Supabase authentication log retention depends on the service plan and log settings. Hetzner infrastructure records follow its operational and security retention rules. Cloudflare and GitHub manage request logs under their own service settings and security policies. Google and Apple apply their own account, group, testing and diagnostic retention rules. These records have separate lifecycles from our server backups.</li>
 </ul>
