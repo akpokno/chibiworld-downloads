@@ -78,6 +78,14 @@ form.onsubmit=async event=>{
     if(reset&&!done)for(const field of [code,pass,repeat])field.disabled=false;
   }
 };
+const dialog=el('account-recovery');
+if(dialog)dialog.addEventListener('close',()=>{
+  if(done){
+    form.reset();
+    done=form.hidden=false;
+    stage(false);
+  }
+});
 window.addEventListener('pagehide',clear);
 form.hidden=false;
 })();

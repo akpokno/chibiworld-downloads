@@ -10,7 +10,21 @@
 <script defer src="roster.js"></script><script defer src="app.js"></script>
 <script defer src="online.js"></script>
 <link rel="stylesheet" href="feedback.css"><script defer src="feedback.js"></script>
-<style>nav a[href="forgot-password.html"]{color:var(--gold)}@media(min-width:801px) and (max-width:1160px){header .bar{width:96%}header nav{gap:12px}header nav a{font-size:13px}header .brand{font-size:18px}header .brand img{width:30px}header .compact{padding:0 10px}}@media(min-width:801px) and (max-width:930px){header .brand i{display:none}}@media(max-width:800px){nav.open{max-height:calc(100dvh - 62px);overflow:auto;gap:4px}nav.open a{min-height:44px}}</style></head>
+<style>nav a[href="forgot-password.html"]{color:var(--gold)}@media(min-width:801px) and (max-width:1160px){header .bar{width:96%}header nav{gap:12px}header nav a{font-size:13px}header .brand{font-size:18px}header .brand img{width:30px}header .compact{padding:0 10px}}@media(min-width:801px) and (max-width:930px){header .brand i{display:none}}@media(max-width:800px){nav.open{max-height:calc(100dvh - 62px);overflow:auto;gap:4px}nav.open a{min-height:44px}}</style><link rel="stylesheet" href="recovery.css">
+<style>
+.recover-now{display:inline-flex;align-items:center;justify-content:center;gap:9px;color:var(--gold);font-size:16px;font-weight:600;min-height:46px;margin:12px 0 0;padding:0 16px;border:1px solid #ffdb9166;border-radius:14px;background:#0a132cda}
+.recover-now:hover{background:#223253;border-color:var(--gold)}
+#account-recovery{margin:auto;max-height:92vh;max-height:92dvh;width:min(460px,94vw);max-width:94vw;overscroll-behavior:contain;color:var(--light)}
+#account-recovery::backdrop{background:#03091bca;backdrop-filter:blur(5px)}
+body:has(#account-recovery[open]){overflow:hidden}
+#account-recovery h2{color:var(--gold);margin:22px 0 10px;font:normal clamp(27px,6vw,38px)/1.15 var(--serif);text-align:left}
+#account-recovery .close-form{position:absolute;top:6px;right:6px;width:44px;font-size:26px}
+#account-recovery .brand{margin-right:24px;white-space:normal;flex-wrap:wrap;font-size:18px}
+#account-recovery .brand img{width:32px}
+@media(max-width:800px){.recover-now{margin-top:10px;font-size:15px}}
+</style>
+<script defer src="recovery.js?v=2"></script><script defer src="account-dialog.js"></script>
+</head>
 <body>
 <header><div class="wrap bar">
 <a class="brand" href="#home"><img src="moonbell.png" alt="" width="44" height="44">Moonbell <i>Odyssey</i></a>
@@ -26,6 +40,7 @@
 <p>Six classes. One shared world. Cross the bridge at Briarbell and carve your own path in a chibi fantasy MMORPG.</p>
 <div class="buttons"><a class="cta" href="#classes">Explore Classes <span>↓</span></a>
 <a class="ghost" href="#world">Gameplay</a></div>
+<a class="recover-now" href="forgot-password.html"><svg aria-hidden="true" width="17" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="9" width="16" height="11" rx="3"/><path d="M5 9V7a5 5 0 0 1 10 0v2M10 13v3"/></svg>Forgot password?</a>
 </div>
 <a class="scroll" href="#classes" aria-label="Scroll to classes"><span>✦</span></a></section>
 <section class="wrap pad" id="classes">
@@ -117,4 +132,26 @@
 <details><summary>What should I expect as a tester?</summary><p>This is an early playable build. The portraits and cover are concept art. In-game models, abilities and balance are evolving. Party controls and dungeons are still in development. Progress may change before release.</p></details>
 </section></main>
 <footer><div class="wrap"><a href="#home" class="brand"><img src="moonbell.png" width="32" height="32" alt=""> Moonbell <i>Odyssey</i></a><a href="privacy.html">Privacy policy</a><a href="forgot-password.html">Forgot password?</a><a href="delete-account.html">Delete account</a><a href="#home">Back to top ↑</a></div></footer>
+<dialog class="panel" id="account-recovery" aria-labelledby="title"><button type="button" class="close-form" aria-label="Close">×</button>
+<a class="brand" href="./"><img width="40" height="40" src="moonbell.png" alt="">Moonbell <i>Odyssey</i></a>
+<h2 id="title" tabindex="-1">Forgot password?</h2>
+<p id="intro">Enter your Moonbell Odyssey account email to get a one-time code.</p>
+<noscript>Enable JavaScript to reset your password, or use Forgot password in the game.</noscript>
+<form id="recover" method="dialog" hidden>
+<label for="email">Email address</label>
+<input type="email" id="email" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="254" required placeholder="you@example.com">
+<div id="fields" hidden>
+<label for="code">Email code</label>
+<input type="text" inputmode="numeric" id="code" autocomplete="one-time-code" pattern="[0-9]{6,16}" maxlength="16" required disabled>
+<label for="password">New password</label>
+<input id="password" type="password" autocomplete="new-password" minlength="8" required disabled aria-describedby="hint">
+<small id="hint">Use at least 8 characters.</small>
+<label for="repeat">Confirm new password</label>
+<input id="repeat" type="password" autocomplete="new-password" minlength="8" required disabled>
+</div>
+<p role="status" aria-live="polite" id="status"></p>
+<button type="submit" class="cta" id="submit">Send code</button>
+<button type="button" id="switch">I already have a code</button>
+</form>
+<button type="button" class="home">Back to home page</button></dialog>
 </body></html>
